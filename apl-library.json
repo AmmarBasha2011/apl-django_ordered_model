@@ -1,0 +1,20 @@
+{
+  "name": "django_ordered_model",
+  "package": "django-ordered-model",
+  "version": "1.0.0",
+  "title": "مكتبة django_ordered_model — مكتبة ordered_model للغة APL للغة APL",
+  "description": "مكتبة ordered_model للغة APL. كلمات عربية للغة APL تلف حزمة ordered_model.",
+  "entry": "django_ordered_model_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-ordered-model"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_ordered_model"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_ordered_model"
+}
